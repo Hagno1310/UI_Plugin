@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "message": "TypeError at parser.ts:41",
+        "veeAgent": {
+            "title": "Vee — Screening agent",
+            "content": "Candidate checked failing tests before asking Claude, validating assumptions and surfacing concrete errors to ground the next debugging step."
+        }
+    },
+    {
+        "id": 2,
+        "message": "TypeError at parser.ts:41",
+        "frames": [
+        { "file": "parser.ts:41:42", "method": "parse", "active": true },
+        { "file": "config.service.ts:89:5", "method": "loadConfig", "active": false },
+        { "file": "app.ts:156:8", "method": "initialize", "active": false },
+        { "file": "main.ts:23:3", "method": "bootstrap", "active": false }
+        ]
+    }
+]
