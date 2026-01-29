@@ -1,15 +1,18 @@
 [
   {
     "id": 2,
+    "header": "@@ -10,5 +10,7 @@",
     "lines": [
-        { "oldLine": 38, "newLine": 38, "type": "normal", "content": "function validateInput(input) {" },
-        { "oldLine": 39, "type": "remove", "content": "const parse = (input) => input.trim();" },
-        { "newLine": 39, "type": "add", "content": "cxport function parse(input: string): ParsedResult {" },
-        { "newLine": 40, "type": "add", "content": "const trimmed = input.trim();" },
-        { "oldLine": 40, "newLine": 41, "type": "normal", "content": "if (!input) return null;" },
-        { "newLine": 42, "type": "add", "content": "if (!config) throw new TypeError(\"Missing config\");" },
-        { "oldLine": 41, "newLine": 43, "type": "normal", "content": "return processInput(input);" },
-        { "oldLine": 42, "newLine": 44, "type": "normal", "content": "}" }
+      { "type": "normal", "content": "let todos = [" },
+      { "type": "normal", "content": "    { id: 1, task: \"Learn Node.js\", completed: false }," },
+      { "type": "normal", "content": "];" },
+      { "type": "normal", "content": "" },
+      { "type": "remove", "content": "app.get('/todos')" },
+      { "type": "remove", "content": "\\ No newline at end of file" },
+      { "type": "add", "content": "app.get('/todos', (req, res) => {" },
+      { "type": "add", "content": "    " },
+      { "type": "add", "content": "})" },
+      { "type": "add", "content": "\\ No newline at end of file" }
     ]
   }
 ]
