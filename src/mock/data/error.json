@@ -9,8 +9,8 @@
       "npm error A complete log of this run can be found in: C:\\Users\\HP\\AppData\\Local\\npm-cache\\_logs\\2026-01-27T06_23_24_934Z-debug-0.log"
     ],
     "veeAgent": {
-      "title": "Vee — Analyzing NPM Build Error",
-      "content": "The error \"Missing script: 'build'\" indicates that the 'build' command is not defined in the 'scripts' section of the package.json file. To resolve this, I need to inspect the package.json to verify the available scripts and add a 'build' script if it's missing."
+      "title": "Vee - Workflow screening agent",
+      "content": "Analyzes npm build failures by examining missing script configurations, validates package.json structure, and surfaces specific error details including script names, log file locations, and recommended remediation steps to resolve the build process."
     }
   },
   {
