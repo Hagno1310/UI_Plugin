@@ -1,14 +1,6 @@
 [
   {
     "id": 1,
-    "lines": [
-      "npm test→exetCode=1 (18s)"
-    ]
-  },
-  {
-    "id": 2,
-    "lines": [
-      "npm test -- --verbose"
-    ]
+    "lines": ["npm run build"]
   }
 ]

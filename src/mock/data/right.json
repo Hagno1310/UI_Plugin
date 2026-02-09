@@ -1,42 +1,54 @@
 [
-    {
-        "id":1,
-        "title":"Run tests and observe failure",
-        "time":"",
-        "icons": [],
-        "expanded": true,
-        "duration":""
-    },
-    {
-        "id":2,
-        "title":"Inspect stacktrace and open relevant file",
-        "time":"",
-        "icons": [],
-        "expanded": true,
-        "duration":""
-    },
-    {
-        "id":3,
-        "title":"Asking Claude for diagnosis and minimal fix",
-        "time":"",
-        "icons": [],
-        "expanded": true,
-        "duration":""
-    },
-    {
-        "id":4,
-        "title":"Apply fix in parser.ts",
-        "time":"",
-        "icons": [],
-        "expanded": true,
-        "duration":""
-    },
-    {
-        "id":5,
-        "title":"Add test for edge case",
-        "time":"",
-        "icons": [],
-        "expanded": true,
-        "duration":""
-    }
+  {
+    "id": 1,
+    "title": "Run build failure",
+    "time": "12:05",
+    "icons": [
+      { "name": "terminal", "className": "text-[#CCCCCC]" },
+      { "name": "error", "className": "text-[#f07178]" }
+    ],
+    "expanded": true,
+    "duration": ""
+  },
+  {
+    "id": 2,
+    "title": "Implement GET /todos route",
+    "time": "20:38",
+    "icons": [
+      { "name": "terminal", "className": "text-[#CCCCCC]" },
+      { "name": "codeRounded", "className": "text-[#81c784]" }
+    ],
+    "expanded": true,
+    "duration": ""
+  },
+  {
+    "id": 3,
+    "title": "Asking Claude for diagnosis and minimal fix",
+    "time": "25:10",
+    "icons": [
+      { "name": "terminal", "className": "text-[#CCCCCC]" },
+      { "name": "codeRounded", "className": "text-[#81c784]" }
+    ],
+    "expanded": true,
+    "duration": ""
+  },
+  {
+    "id": 4,
+    "title": "Apply fix in parser.ts",
+    "time": "30:00",
+    "icons": [
+      { "name": "terminal", "className": "text-[#CCCCCC]" },
+      { "name": "codeRounded", "className": "text-[#81c784]" }
+    ],
+    "expanded": true,
+    "duration": ""
+  },
+  {
+    "id": 5,
+    "title": "Add test for edge case",
+    "time": "35:45",
+    "icons": [],
+    "expanded": true,
+    "duration": ""
+  }
 ]

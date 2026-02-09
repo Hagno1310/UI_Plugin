@@ -51,8 +51,8 @@ export function ErrorView({ stepId }: { stepId?: number }) {
 
         {/* Frame29 */}
         <div className="flex flex-col gap-[4px] items-center justify-center relative shrink-0 w-[267px]">
-          <p className="font-medium text-[#f07178] text-[8.421px] w-full leading-normal">
-            {data.message}
+          <p className="font-medium text-[#f07178] text-[8.421px] w-full leading-normal whitespace-pre-wrap">
+            {Array.isArray(data.message) ? data.message.join('\n') : data.message}
           </p>
           {/* Frame28 */}
           {data.frames && data.frames.length > 0 && (
